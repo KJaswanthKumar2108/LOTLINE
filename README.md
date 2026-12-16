@@ -33,11 +33,12 @@ npm run dev
 ```
 Open `http://localhost:5173`.
 
-### 4. Synthetic Demo Credentials (`Verdant Valley Foods Ltd. [DEMO]`)
-- **Quality Manager**: `qm@verdantvalley.demo` / `LotlineDemo2026!`
-- **Investigator**: `investigator@verdantvalley.demo` / `LotlineDemo2026!`
-- **Administrator**: `admin@verdantvalley.demo` / `LotlineDemo2026!`
-- **Read-only Viewer**: `viewer@verdantvalley.demo` / `LotlineDemo2026!`
+### 4. Synthetic Demo Accounts (`Verdant Valley Foods Ltd. [DEMO]`)
+When `DEMO_MODE_ENABLED=true`, demo accounts are seeded using the password configured in `DEMO_USER_PASSWORD`:
+- **Quality Manager**: `qm@verdantvalley.demo`
+- **Investigator**: `investigator@verdantvalley.demo`
+- **Administrator**: `admin@verdantvalley.demo`
+- **Read-only Viewer**: `viewer@verdantvalley.demo`
 
 ## Flagship Demonstration Workflow (Steps 1–15)
 1. Sign in as **Investigator** (`investigator@verdantvalley.demo`) and upload inspection/batch/complaint documents on **Document Ingestion**.
@@ -46,7 +47,3 @@ Open `http://localhost:5173`.
 4. Sign in as **Quality Manager** (`qm@verdantvalley.demo`), open **Action & Audit Centre**, **Approve** the recommendation, record execution, and **Verify Outcome** (`EFFECTIVE` / `INEFFECTIVE` / `INCONCLUSIVE`).
 5. Verification triggers `hindsight_service.retain_experience(...)` to store the verified experience in Hindsight Cloud.
 6. Create/investigate a subsequent related incident (`INC-2026-024`) and observe the newly retained experience retrieved in Hindsight Recall & Reflection.
-
-## Band AI Desktop Requirement (Hack With Hyderabad 4.0)
-Hack With Hyderabad 4.0 requires participants to download and use **Band Desktop** (`https://docs.band.ai`).
-- **Status**: LOTLINE does not invent an undocumented API integration with Band AI. Participants should install Band Desktop separately per the official organiser instructions and capture usage evidence for submission.
