@@ -1,0 +1,42 @@
+databases:
+  - name: lotline-db
+    plan: free
+    databaseName: lotline
+    user: lotline
+
+services:
+  - type: web
+    name: lotline-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+      - key: APP_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: lotline-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GROQ_MODEL
+        value: openai/gpt-oss-120b
+      - key: HINDSIGHT_API_URL
+        value: https://api.hindsight.vectorize.io
+      - key: HINDSIGHT_API_KEY
+        sync: false
+      - key: HINDSIGHT_BANK_ID
+        value: lotline-food-safety
+      - key: FRONTEND_URL
+        sync: false
+      - key: DEMO_MODE_ENABLED
+        value: "true"
+      - key: DEMO_USER_PASSWORD
+        sync: false
