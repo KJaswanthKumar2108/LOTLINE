@@ -33,12 +33,11 @@ npm run dev
 ```
 Open `http://localhost:5173`.
 
-### 4. Synthetic Demo Accounts (`Verdant Valley Foods Ltd. [DEMO]`)
-When `DEMO_MODE_ENABLED=true`, demo accounts are seeded using the password configured in `DEMO_USER_PASSWORD`:
-- **Quality Manager**: `qm@verdantvalley.demo`
-- **Investigator**: `investigator@verdantvalley.demo`
-- **Administrator**: `admin@verdantvalley.demo`
-- **Read-only Viewer**: `viewer@verdantvalley.demo`
+### 4. Synthetic Demo Credentials (`Verdant Valley Foods Ltd. [DEMO]`)
+- **Quality Manager**: `qm@verdantvalley.demo` / `c33fa6f14ca14d33b7e846f3f7596a1238db640d5502af4dde96005bcd21c330`
+- **Investigator**: `investigator@verdantvalley.demo` / `c33fa6f14ca14d33b7e846f3f7596a1238db640d5502af4dde96005bcd21c330`
+- **Administrator**: `admin@verdantvalley.demo` / `c33fa6f14ca14d33b7e846f3f7596a1238db640d5502af4dde96005bcd21c330`
+- **Read-only Viewer**: `viewer@verdantvalley.demo` / `c33fa6f14ca14d33b7e846f3f7596a1238db640d5502af4dde96005bcd21c330`
 
 ## Flagship Demonstration Workflow (Steps 1–15)
 1. Sign in as **Investigator** (`investigator@verdantvalley.demo`) and upload inspection/batch/complaint documents on **Document Ingestion**.
